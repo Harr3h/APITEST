@@ -23,6 +23,7 @@ loadExchanges()
 ```
 Output: mapped JSON key value pairs to python dict 
 
+---
 To list all exchanges, along with their exchange name and MIC, run the function:
 
 ```python
@@ -30,18 +31,21 @@ allExchanges()
 ```
 Output: ```Exchange: ‘name’ Symbol: ‘mic’```
 
+---
 To find all exchanges within a given city, run the function: 
 ```python
 findExchangesByCity(city)
 ```
 Output: ``` ‘name’ | ‘mic’ | ‘city’ ```
 
+---
 To find an exchange by its MIC code, run:
 ```python
 findExchangeBySymb(symbol)
 ```
 Output: ``` ’name’ | ‘mic’ | ‘city’ ```
 
+---
 ### End of day functions:
 To make an API call for the end of day data of a specified company inside another function or outside a function, run:
 ```python
@@ -49,11 +53,14 @@ endOFDayLoad(symbol)
 ```
 Output: mapped JSON key value pairs to python dict 
 
+---
 To find the end of day data of a specified company on a certain day, run the function:
 ```python
 getEODbyDay(symbol, day)
 ```
 Output: ```Symbol: 'symbol' | Open: 'open' | High: 'high' | Low: 'low' | Close: 'close' | Volume: 'volume' | Dividend: 'dividend' ```
+
+---
 
 ### Intraday Functions:
 To find the intraday performance of a specified stock in a particular exchange over an interval, run the function:
